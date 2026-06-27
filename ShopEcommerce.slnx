@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ShopEcommerce.Domain/ShopEcommerce.Domain.csproj" />
+        <Project Path="src/ShopEcommerce.Application/ShopEcommerce.Application.csproj" />
+        <Project Path="src/ShopEcommerce.EntityFrameworkCore/ShopEcommerce.EntityFrameworkCore.csproj" />
+        <Project Path="src/ShopEcommerce.Domain.Shared/ShopEcommerce.Domain.Shared.csproj" />
+        <Project Path="src/ShopEcommerce.Application.Contracts/ShopEcommerce.Application.Contracts.csproj" />
+        <Project Path="src/ShopEcommerce.HttpApi/ShopEcommerce.HttpApi.csproj" />
+        <Project Path="src/ShopEcommerce.HttpApi.Client/ShopEcommerce.HttpApi.Client.csproj" />
+        <Project Path="src/ShopEcommerce.HttpApi.Host/ShopEcommerce.HttpApi.Host.csproj" />
+        <Project Path="src/ShopEcommerce.DbMigrator/ShopEcommerce.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ShopEcommerce.Application.Tests/ShopEcommerce.Application.Tests.csproj" />
+        <Project Path="test/ShopEcommerce.EntityFrameworkCore.Tests/ShopEcommerce.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ShopEcommerce.TestBase/ShopEcommerce.TestBase.csproj" />
+        <Project Path="test/ShopEcommerce.Domain.Tests/ShopEcommerce.Domain.Tests.csproj" />
+        <Project Path="test/ShopEcommerce.HttpApi.Client.ConsoleTestApp/ShopEcommerce.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
